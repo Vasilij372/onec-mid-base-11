@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b243aae3-105b-49a7-96ea-31a492ba8997">
+  <producedTypes>
+    <objectType typeId="e0ba86f6-abc1-495f-8884-8cd20bfa7dc3" valueTypeId="370adbeb-9296-4a51-9ab4-77e96c6c19eb"/>
+    <refType typeId="ee0f9b00-745a-4528-9601-2a40f1ca7886" valueTypeId="263f1ea1-64c2-4cbf-b36b-c575e3e2f721"/>
+    <selectionType typeId="35b6847e-7fd8-45cf-81c8-da8a4b21a0bc" valueTypeId="80941a0c-194b-49a2-bb7e-03f0f52a79fc"/>
+    <listType typeId="9512f96f-f224-404b-b778-91cfe245f25d" valueTypeId="47b9f0fb-868d-4391-be77-6b33fe494b6a"/>
+    <managerType typeId="44e9bd3a-daa2-4c78-86fb-3e6c161bdf7d" valueTypeId="79e077f2-c497-433c-8f16-1e8ebcf8697d"/>
+  </producedTypes>
+  <name>КонтактныеЛица</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контактные лица</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.КонтактныеЛица.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.КонтактныеЛица.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Контактные лица</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <owners>Catalog.Контрагенты</owners>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
