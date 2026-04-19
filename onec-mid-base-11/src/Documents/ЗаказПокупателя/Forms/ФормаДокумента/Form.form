@@ -329,6 +329,10 @@
         <dataPath xsi:type="form:DataPath">
           <segments>Объект.СогласованнаяСкидка</segments>
         </dataPath>
+        <handlers>
+          <event>OnChange</event>
+          <name>СогласованнаяСкидкаПриИзменении</name>
+        </handlers>
         <extendedTooltip>
           <name>СогласованнаяСкидкаРасширеннаяПодсказка</name>
           <id>171</id>
